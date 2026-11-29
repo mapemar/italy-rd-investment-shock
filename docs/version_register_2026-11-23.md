@@ -1,6 +1,6 @@
 # Working-file and version register
 
-**Updated:** 23 November 2026  
+**Updated:** 29 November 2026  
 **Repository:** `mapemar/italy-rd-investment-shock`
 
 This register prevents chat names, workbook vintages and analytical outputs from being confused. It supplements `data/README.md`; it does not replace the canonical methodology or decision log.
@@ -27,7 +27,8 @@ This register prevents chat names, workbook vintages and analytical outputs from
 | `data/intermediate/pilots/PRIN_2022_PNRR_Pilot_Final_v0.2.md` | v0.2 XLSX content note | Pilot award totals, CNR-IAC case study, Frascati crosswalk, automation backlog and source register | Text companion; not the original Excel binary |
 | `documents/methodology/RD_Policy_to_Macro_Methodology_v0.1.md` | v0.1 DOCX transcription | 20 Nov 2026 methodology note and PRIN direct-research pilot protocol | Historical working note; canonical rules remain in `docs/methodology.md` |
 | `documents/workstream_notes/historical_census/Continua Stima PNRR R&D.txt` | v18 notes | Chat extraction summary | Not the original v18 workbook or primary evidence |
-| `documents/workstream_notes/historical_census/Continua lestrazione.txt` | v19 notes | Chat extraction summary | Not the original v19 workbook or primary evidence |
+| `documents/workstream_notes/historical_census/Continua lestrazione.txt` | v19 notes | Chat extraction summary | Conversation attachment; full text not committed in this update due to export restriction |
+| `docs/historical_census_extraction_continuation_2026-11-29.md` | v18/v19 notes | Consolidated continuation/status record, including extraction scope, caveats and next actions | Work-history synthesis only; not a validated dataset |
 
 ## Referenced but not uploaded as original binaries
 
