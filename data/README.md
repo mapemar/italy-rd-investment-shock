@@ -81,3 +81,14 @@ The v15 workbook is the current local working artefact, but the binary workbook 
 5. Link payments to implementing bodies and final recipients without double counting.
 6. Build annual eligible recipient R&D expenditure and additionality profiles.
 7. Export a model-ready annual shock table with scenario, price basis, sector and source identifiers.
+
+
+## PRIN 2022 PNRR feasibility pilot
+
+The original pilot workbooks v0.1 and v0.2 and the MUR quantification working paper are preserved as downloadable conversation originals; their binary files are not currently committed to this repository. The final v0.2 workbook is represented in-repository by:
+- `data/intermediate/pilots/PRIN_2022_PNRR_Pilot_Final_v0.2.md` — content note and limitations;
+- `data/intermediate/pilots/prin_2022_pnrr_v0.2/` — six sheet-level CSV exports;
+- `docs/prin_2022_pnrr_data_reconstruction_protocol.md` — project/CUP/entity/local-unit linkage, funding/performance-sector separation, Frascati cost treatment, transaction-date allocation and additionality workflow;
+- `scripts/export_prin_pilot_sheets.py` — reproducible exporter from the original v0.2 workbook.
+
+The CSVs are convenience exports, not a validated national dataset. The pilot has 1,778 award records only as an aggregate count, not a complete project-level register. National CUP/beneficiary/local-unit mappings, transaction-level rendiconti and annual R&D-performance data remain gaps.
