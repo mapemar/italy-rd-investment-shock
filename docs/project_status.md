@@ -1,7 +1,7 @@
 # Project status and next actions
 
 **Project:** Italy R&D Investment Shock  
-**Status date:** 15 November 2026  
+**Status date:** 29 November 2026  
 **Purpose:** Single-page management summary. For live charts and CSV exploration, open the [Research Dashboard](../dashboard/index.html).
 
 ## Executive assessment
@@ -11,6 +11,10 @@ The project has moved beyond initial architecture and policy screening. It has a
 It has **not yet produced an annual estimate of additional R&D expenditure**. The central remaining challenge is to connect policy measures to actual R&D performed in Italy, establish the counterfactual, and allocate expenditure to the year of performance.
 
 ## Workstream status
+
+**Update (29 November 2026):** The complementary national R&D fiscal census continuation has been documented in `docs/historical_census_extraction_continuation_2026-11-29.md`. The supplied work-history notes report v18 (106 extracted-data records) and an incremental v19 package (71 measures/interventions, 236 annual profiles, 20 fiscal-balance records, 18 documentary sources and 6 exclusions/qualitative measures). These are figures reported by the notes, not independently validated counts. The original workbooks were not available, and the full text attachments could not be exported to GitHub in this session; no workbook-level reconciliation or census-completion claim is made. The historical census remains separate from the PNRR-only estimand.
+
+
 
 | Workstream | Status | Evidence / deliverable | Main remaining task |
 |---|---|---|---|
