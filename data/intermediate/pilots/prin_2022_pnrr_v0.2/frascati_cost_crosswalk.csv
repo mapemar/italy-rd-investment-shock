@@ -1,0 +1,9 @@
+Cost category,Evidence reported / expected,Initial R&D treatment,Issue to validate
+Personnel A1/A2,"Contracts/appointments, payroll, timesheets, standard hourly cost, person-level hours",Strongest candidate for direct R&D labour,Confirm tasks are R&D and avoid double-counting full salary plus standard cost; use project effort.
+Equipment/instruments,"Purchase procedure, invoice, payment, CUP/CIG",Potential R&D capital expenditure if directly used for R&D,Frascati capital expenditure treatment differs from accounting depreciation; establish acquisition year and R&D use.
+Consultancy/services,"Contract, invoice, report, payment, DNSH",Include only where service is directly part of R&D performed for project,"Distinguish outsourced R&D from routine testing, legal/admin and other services; identify performer sector/location."
+Materials/consumables,"Purchase records, project linkage and payment",Include if directly consumed in R&D,Exclude general-purpose/routine items not demonstrably linked to R&D.
+Travel/missions,"Authorisation, receipts, payment, event/activity report",Potential supporting R&D cost,Include only mission directly supporting R&D; dissemination/conference attendance may require separate judgement.
+Dissemination/publications/open access,Invoices and project linkage,Not automatically R&D performance,Usually distinguish communication/dissemination from actual R&D activity.
+General costs / flat rate,15% flat rate on reported personnel (as described in CNR technical report),Do not automatically add as direct R&D; treat separately pending Frascati/statistical treatment,Need rule-based allocation and avoid treating overhead as extra direct research labour.
+Doctoral / research contracts,"Contract, payroll, hours, project work packages","Count actual research effort, not training/education as such",Separate research task time from formal training and coursework.
