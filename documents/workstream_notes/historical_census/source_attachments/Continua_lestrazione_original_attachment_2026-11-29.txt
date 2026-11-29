@@ -1,0 +1,72 @@
+Ho ripreso l'estrazione e completato una nuova passata sulle fonti parlamentari e legislative 2018–2025.
+
+<badge color="success">Estrazione integrativa completata</badge>
+
+**Ho preparato un nuovo workbook v19, senza sovrascrivere il v18.**
+
+<box border radius="lg" padding={3} gap={2}>
+  **R&D Fiscal Census – Italy 2018–2025**
+
+  <title size="2xl" color="success" tabularNums>71</title>
+  <text color="secondary" size="xs">Record di misure e interventi censiti nel pacchetto integrativo</text>
+  <divider color="subtle"/>
+  <grid columns={2} gap={3}>
+    <grid-item>
+      **236**
+
+      <text color="secondary" size="xs">Annual profile records</text>
+    </grid-item>
+    <grid-item>
+      **20**
+
+      <text color="secondary" size="xs">Fiscal balance records</text>
+    </grid-item>
+    <grid-item>
+      **18**
+
+      <text color="secondary" size="xs">Fonti documentali</text>
+    </grid-item>
+    <grid-item>
+      **6**
+
+      <text color="secondary" size="xs">Esclusioni e misure qualitative</text>
+    </grid-item>
+  </grid>
+  [<icon name="file-ms-excel" size="sm" /> Scarica il workbook v19](sandbox:/mnt/data/RD_Italy_2018_2025_Extraction_Continuation_v19.xlsx)
+</box>
+
+### Principali risultati della nuova estrazione
+
+| Periodo | Misure particolarmente rilevanti |
+|---|---|
+| 2018–19 | Reclutamento ricercatori, OGS, GSSI, IPCEI, venture capital |
+| 2020 | Fondo nazionale ricerca e ANR, €500m Fondo trasferimento tecnologico, Human Technopole, infrastrutture di ricerca |
+| 2021 | FOE, PNR, infrastrutture di ricerca, credito R&D Sud, ecosistemi dell'innovazione |
+| 2022 | FIS, FISA, incremento FOE, piano CNR, credito R&D |
+| 2023 | ISPRA, Chips JU, finanziamenti MASAF, personale enti di ricerca |
+| 2024 | Personale enti non vigilati MUR, ricerca agricola, Chips JU, FCS |
+| 2025 | Ricerca sanitaria PNC, CREA, CNR, NATO Innovation Fund |
+
+Particolarmente importanti le nuove verifiche sul Fondo nazionale per la ricerca del 2020 (€25m nel 2020, €200m nel 2021 e €300m annui dal 2022), sulle risorse per il trasferimento tecnologico (€500m nel 2020) e sui successivi finanziamenti FIS/FISA. <Cite refs={["turn252446view0","turn715940search25","turn538138view0","turn223874view0"]}/>
+
+### Correzioni metodologiche importanti
+
+Ho anche corretto alcune serie e separato grandezze che non devono essere sommate:
+
+- **IPCEI:** riconciliazione delle autorizzazioni 2019–2024 con i successivi rifinanziamenti.
+- **CREA:** aggiornamento a €22,5m annui dal 2020.
+- **ISPRA:** distinzione fra autorizzazione legislativa e profili dei tre saldi.
+- **NATO Innovation Fund:** separazione fra €7,65m di transazione finanziaria e €76.500 di costi correnti.
+- **Green New Deal:** distinzione fra dotazione del fondo, capacità di garanzia e spesa R&D effettiva.
+
+<Cite refs={["turn274011view0","turn620355view0","turn884586view1","turn648897view0"]}/>
+
+**Una precisazione:** il v19 è un pacchetto integrativo, non il master v18 già consolidato. Gli identificativi `Measure_ID` permettono di riconciliare i record ed evitare duplicazioni prima della fusione.
+
+Il prossimo passaggio è consolidare v18 e v19 in un unico database, con una serie annuale 2018–2025 che distingua:
+1. R&D strettamente identificabile secondo Frascati;
+2. supporto pubblico alla ricerca con componente R&D non interamente identificabile;
+3. innovazione, venture capital e strumenti finanziari;
+4. riduzioni e riallocazioni delle risorse pubbliche.
+
+È questa distinzione che renderà il database utilizzabile per costruire successivamente gli shock di spesa R&D nel modello macroeconomico.
