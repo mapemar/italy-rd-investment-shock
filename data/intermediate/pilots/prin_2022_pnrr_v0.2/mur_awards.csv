@@ -1,0 +1,10 @@
+Macro-sector,Description,Projects funded,Awarded contribution EUR,Share of projects,Share of awards,Average award EUR
+LS,Life Sciences,629,147000000,0.3537682789651294,0.3504222688460243,233704.2925278219
+SH,Social Sciences and Humanities,524,126000000,0.2947131608548931,0.3003619447251637,240458.0152671756
+PE,Physical Sciences and Engineering,625,146493888,0.3515185601799775,0.3492157864288121,234390.2208
+TOTAL,Published sector table,1778,419493888,1,1,235935.8200224972
+ENVELOPE,Gross envelope stated in official reporting,,420000000,,,
+RECONCILIATION,Envelope less published sector award totals,,506112,,0.001205028571428571,
+,,,,,,
+Interpretation,"The three sector amounts and project counts are transcribed from the MUR admission-decree page; their sum is independently calculated here. The 506,112 EUR difference needs reconciliation against the evaluation/monitoring reserve and any subsequent adjustments.",,,,,
+Sector classification,"ERC macrosector is a scientific field classification, NOT the institutional performing-sector classification (HERD/GOVERD/BERD). Do not use LS/SH/PE as sector codes in the macro model.",,,,,
