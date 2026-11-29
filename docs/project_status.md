@@ -12,7 +12,9 @@ It has **not yet produced an annual estimate of additional R&D expenditure**. Th
 
 ## Workstream status
 
-**Update (29 November 2026):** The complementary national R&D fiscal census continuation has been documented in `docs/historical_census_extraction_continuation_2026-11-29.md`. The supplied work-history notes report v18 (106 extracted-data records) and an incremental v19 package (71 measures/interventions, 236 annual profiles, 20 fiscal-balance records, 18 documentary sources and 6 exclusions/qualitative measures). These are figures reported by the notes, not independently validated counts. The original workbooks were not available, and the full text attachments could not be exported to GitHub in this session; no workbook-level reconciliation or census-completion claim is made. The historical census remains separate from the PNRR-only estimand.
+**Update (29 November 2026):** The complementary national R&D fiscal census continuation is documented in `docs/historical_census_extraction_continuation_2026-11-29.md`. The v18/v19 conversation notes are archived both as summaries and as original text attachments under `documents/workstream_notes/historical_census/`. They report v18 (106 extracted-data records) and v19 (71 measures/interventions, 236 annual profiles, 20 fiscal-balance records, 18 documentary sources and 6 exclusions/qualitative measures); these counts are not independently validated. The original v18/v19 Excel binaries were not present in the current upload, and no workbook-level reconciliation or census-completion claim is made. The historical census remains separate from the PNRR-only estimand.
+
+**PRIN pilot update (29 November 2026):** The original PRIN pilot workbooks v0.1 and v0.2, the MUR quantification working paper and the policy-to-macro methodology DOCX are available as downloadable conversation originals. The repository now includes v0.2 sheet-level CSV exports, a reproducible exporter, and a PRIN-specific protocol covering project/CUP/entity/local-unit linkage, funding-source versus performing-sector classification, Frascati cost treatment, transaction-date allocation and additionality. This remains a feasibility pilot: no complete national project/CUP register, transaction-level rendiconti or annual national PRIN R&D-performance series has been obtained.
 
 
 
@@ -46,6 +48,7 @@ Statuses are qualitative management judgements, not measured completion percenta
 - Young researchers, extended partnerships, National Centres, innovation ecosystems, research/innovation infrastructures and doctoral programmes screened.
 - MIMIT measures screened include IPCEIs, hydrogen R&D, innovation agreements, space, strategic supply chains, Net Zero, technology transfer, PoC and tax incentives.
 - Industrial project register includes IPCEI participant/CUP records and selected industrial workstreams. A project/fund allocation is not automatically R&D performed.
+- PRIN 2022 PNRR pilot: 1,778 projects and EUR 419,493,888 in published MUR award totals; the EUR 506,112 difference to the EUR 420m envelope remains unexplained. A CNR-IAC five-local-unit case study shows quadrimestral reporting but an unresolved EUR 28,377 (about 8.3%) excess of reported spend over the listed local-unit allocations. Neither figure is a national annual execution/R&D estimate.
 
 ### Budget and execution
 - 2026 Budget Law Treasury returns: EUR 7.102bn over 2026–2028. This is a financing/budget operation, not negative R&D expenditure in those years.
@@ -58,7 +61,7 @@ Statuses are qualitative management judgements, not measured completion percenta
 
 1. Annual State-budget chapter appropriations and final accounts, linked to PNRR measures and funding sources.
 2. Consistent annual statistical baseline (GERD and sectors of performance; funding sources; GBARD as a distinct budget indicator).
-3. Measure-level actual expenditure and the fraction that meets the Frascati R&D definition.
+3. Measure-level actual expenditure and the fraction that meets the Frascati R&D definition. For PRIN, obtain national project/CUP/beneficiary/local-unit registers and transaction-level or monthly/quadrimestral rendiconti with exact dates.
 4. Additionality evidence and counterfactuals, especially for tax credits, projects-in-being, financial instruments and mixed industrial schemes.
 5. Performance-year profiles and conversion to 2019 constant prices.
 6. Model-specific variable mapping.
@@ -105,4 +108,7 @@ Statuses are qualitative management judgements, not measured completion percenta
 - [2026 PNRR budget reconciliation](pnrr_2026_budget_reconciliation.md)
 - [Data dictionary](data_dictionary.md)
 - [Decision log](decisions_log.md)
+- [PRIN 2022 PNRR project linkage and annual R&D execution protocol](prin_2022_pnrr_data_reconstruction_protocol.md)
+- [PRIN pilot v0.2 structured CSV exports](../data/intermediate/pilots/prin_2022_pnrr_v0.2/README.md)
+- [Original attachment manifest](../documents/attachment_manifests/RD_Policy_Data_Engine_Conversation_Originals_2026-11-29.json)
 - [Source catalogue](../config/sources.yaml)
