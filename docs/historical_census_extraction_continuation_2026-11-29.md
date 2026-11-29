@@ -30,7 +30,7 @@ The available evidence in this update consists of two chat-work-history notes de
 
 ## Data availability and limitations
 
-The two source notes were supplied as text attachments, but their original Excel workbooks were not available as binary files. The text attachments could not be exported to the GitHub commit workflow in this session. Consequently:
+The two source notes were supplied as text attachments and are now preserved verbatim under `documents/workstream_notes/historical_census/source_attachments/`. Their original Excel workbooks were not available as binary files in the current conversation upload. Consequently:
 
 1. No workbook cells, sheets, formulas or underlying record-level data have been imported in this update.
 2. Reported record counts and amounts remain statements in the work-history notes until checked against the original workbooks and primary source documents.
@@ -40,10 +40,9 @@ The two source notes were supplied as text attachments, but their original Excel
 
 ## Next steps
 
-1. Commit the two original text notes once an exportable file copy is available.
-2. Obtain the original v18 and v19 workbook binaries.
-3. Inspect workbook schemas, stable IDs, annual profiles, source registers and audit sheets.
-4. Reconcile v19 to v18 by `Measure_ID`, measure/legal basis and year-profile keys; do not append by row count.
-5. Preserve raw extraction values and store harmonised/corrected fields separately.
-6. Validate each financial observation against the cited official source, page/table and fiscal concept.
-7. Keep the 2018–2025 national census isolated from the PNRR-only estimand and from the processed PNRR measure inventory.
+1. Obtain the original v18 and v19 workbook binaries referenced in the historical notes.
+2. Inspect workbook schemas, stable IDs, annual profiles, source registers and audit sheets.
+3. Reconcile v19 to v18 by `Measure_ID`, measure/legal basis and year-profile keys; do not append by row count.
+4. Preserve raw extraction values and store harmonised/corrected fields separately.
+5. Validate each financial observation against the cited official source, page/table and fiscal concept.
+6. Keep the 2018–2025 national census isolated from the PNRR-only estimand and from the processed PNRR measure inventory.
