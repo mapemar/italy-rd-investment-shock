@@ -24,11 +24,15 @@ Use this page to distinguish the canonical PNRR project from supplementary extra
 
 ## Supplementary artefacts from recent conversations
 
-- [MUR quantification working-paper worksheet export (JSON)](../data/intermediate/working_papers/RD_Quantification_Working_Paper_v0.1.json)
+- [PRIN project linkage, Frascati and annual execution protocol](prin_2022_pnrr_data_reconstruction_protocol.md)
 - [PRIN 2022 PNRR pilot v0.2 content note](../data/intermediate/pilots/PRIN_2022_PNRR_Pilot_Final_v0.2.md)
+- [PRIN v0.2 structured CSV exports](../data/intermediate/pilots/prin_2022_pnrr_v0.2/README.md)
+- [PRIN pilot CSV exporter](../scripts/export_prin_pilot_sheets.py)
+- [MUR quantification working-paper worksheet export (JSON)](../data/intermediate/working_papers/RD_Quantification_Working_Paper_v0.1.json)
 - [Policy-to-macro methodology note v0.1](../documents/methodology/RD_Policy_to_Macro_Methodology_v0.1.md)
 - [v18 national fiscal census chat notes](../documents/workstream_notes/historical_census/Continua%20Stima%20PNRR%20R%26D.txt)
 - [v19 supplementary extraction chat notes](../documents/workstream_notes/historical_census/Continua%20lestrazione.txt)
+- [Original v18/v19 conversation attachments](../documents/workstream_notes/historical_census/source_attachments/README.md)
 
 ## Scope warning
 
