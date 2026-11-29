@@ -1,0 +1,12 @@
+Project code,CNR-IAC local unit funded amount EUR,Q1 EUR,Q2 EUR,Q3 EUR,Q4 EUR,Q5 EUR,Q6 EUR,Reported total EUR,Quarter sum EUR,Difference reported total vs funded EUR,Difference % of funded
+P2022BLN38_002,91250,7273.75,10562.75,8602,21036.41,23325.88,24262.16,95063,95062.95,3813,0.04178630136986301
+P2022XJ9SX_002,27850,4455.33,8389.48,9219.32,5376.25,4111.25,2782.31,34334,34333.94,6484,0.232818671454219
+P20228HZWR_002,56500,3560.98,16924.16,16853.66,13191.48,3289,12776.3,66595.6,66595.58,10095.60000000001,0.1786831858407081
+P2022AKRZ9_001,110989,7627.95,14975.79,20829.2,21550.25,21015.62,25366.52,111365.3,111365.33,376.3000000000029,0.003390426078260034
+P2022CMKHN_002,55250,5819,7716.5,8538.75,13282.5,7590,19911.66,62858.4,62858.41,7608.400000000001,0.1377085972850679
+TOTAL,=SUM(B2:B6),=SUM(C2:C6),=SUM(D2:D6),=SUM(E2:E6),=SUM(F2:F6),=SUM(G2:G6),=SUM(H2:H6),=SUM(I2:I6),=SUM(J2:J6),=I7-B7,=K7/B7
+,,,,,,,,,,,
+Critical data-quality flag,"The CNR-IAC technical report states funded amount EUR 341,839 for five local-unit participations, but its quadrimestral reported totals sum to about EUR 370,216. This exceeds the funded amount by about EUR 28,377 (8.3%). The report does not reconcile this discrepancy in the extracted table. Treat these values as a test case only; do not scale to national level or use as a national execution ratio.",,,,,,,,,,
+Scope caveat,"These are amounts for the CNR-IAC local units/participations, not necessarily the entire multi-institution national projects. CNR is an EPR; this local expenditure is a candidate GOVERD performer-sector observation, subject to exact institutional/statistical classification.",,,,,,,,,,
+Timing caveat,"Q1-Q6 are quadrimesters, not calendar years. They span 30 Nov 2023–29 Mar 2024, 30 Mar–29 Jul 2024, 30 Jul–Nov 2024, 30 Nov 2024–29 Mar 2025, 30 Mar–29 Jul 2025, 30 Jul–29 Nov 2025 (as described in university reporting). Exact transaction dates are needed to allocate spend to calendar years.",,,,,,,,,,
+Q6bis,"An extension period 30 Nov 2025–28 Feb 2026 appears in university reporting, but is not separately displayed in the CNR-IAC table. Confirm final data and any closing-period spend.",,,,,,,,,
