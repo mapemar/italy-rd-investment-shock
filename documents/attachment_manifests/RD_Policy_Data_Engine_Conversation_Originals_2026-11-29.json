@@ -1,0 +1,44 @@
+{
+  "prepared_at": "2026-11-29",
+  "source": "Conversation attachments mounted in the current R&D Policy Data Engine conversation",
+  "archive_for_user": "RD_Policy_Data_Engine_Conversation_Originals_2026-11-29.zip",
+  "note": "The archive contains original uploaded bytes for the six files below. The v18/v19 workbook binaries and master v15 workbook were not present among these attachments; their links inside the text notes are historical sandbox references.",
+  "files": [
+    {
+      "filename": "PRIN_2022_PNRR_Pilot_Agent_Backlog_v0.1.xlsx",
+      "size_bytes": 17082,
+      "sha256": "e7012fa5e42e76a192b90209b234ef5a1192f3e4cab98db648ca5d34c8ef66ef",
+      "role": "Original PRIN pilot v0.1 workbook; six sheets."
+    },
+    {
+      "filename": "PRIN_2022_PNRR_Pilot_Final_v0.2.xlsx",
+      "size_bytes": 19445,
+      "sha256": "d1fd9f448d682b7e026cebca322b25f15f0aa3249e052779a4fa6d95607aa708",
+      "role": "Original final PRIN pilot v0.2 workbook; seven sheets, including ANVUR_Reference."
+    },
+    {
+      "filename": "RD_Quantification_Working_Paper_v0.1.xlsx",
+      "size_bytes": 10887,
+      "sha256": "6d5a5cdec1d2f956f4ef4a6f243b15a5b57cc102be10a122d9f8f857601661af",
+      "role": "Original MUR cumulative scenario and annual-input gap working paper."
+    },
+    {
+      "filename": "RD_Policy_to_Macro_Methodology_v0.1.docx",
+      "size_bytes": 42036,
+      "sha256": "d76a34a81a05a66757175b56535f2be68d62d2739d356a37d0a7c2d2a8a8a4e2",
+      "role": "Original methodology note, version 0.1, 20 November 2026."
+    },
+    {
+      "filename": "Continua Stima PNRR R&D.txt",
+      "size_bytes": 3954,
+      "sha256": "346972474adeeea1768273d0cd9ff62981c0ba6ebecedd981cf4666020d8521c",
+      "role": "Original v18 Extraction Round 10 conversation note."
+    },
+    {
+      "filename": "Continua lestrazione.txt",
+      "size_bytes": 3596,
+      "sha256": "8e1cec7e485a2d43800091270b4abb5b82c8da5c16996bfff43e29da0678c96a",
+      "role": "Original v19 supplementary extraction conversation note."
+    }
+  ]
+}
