@@ -93,6 +93,10 @@ Read these files first:
 
 Code should be modular, tested and deterministic where possible. Raw data should not be silently overwritten. Generated outputs should record input versions, parameters and execution date. Do not commit credentials, tokens, personal data or restricted institutional material.
 
+## Macro-model interface
+
+- [QUEST-RD macro-model input specification](docs/quest_rd_macro_model_input_specification.md) — candidate data inputs, R&D knowledge-production mechanism, policy-shock bridge, parameter register and minimum model handoff contract. This is a research/interface note, not a calibrated model or Italian parameter dataset.
+
 ## Project overview and dashboard
 
 - [Interactive Research Dashboard](dashboard/index.html) — project status, workstream overview, selected PNRR economy charts, Treasury return profile, measure table and local CSV explorer.
