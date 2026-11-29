@@ -1,0 +1,12 @@
+Field,Information,Methodological treatment
+Publication,"ANVUR, Rapporto 2026 sul sistema della formazione superiore e della ricerca",Publication year is 2026; it is not the reference year for every underlying datum.
+Relevant section,Focus 1 – Il PNRR e la Missione 4 “Istruzione e Ricerca”,Use as contextual source for MUR-owned PNRR measure-level financial progress.
+Publication date,26 March 2026,Official ANVUR press release date.
+Main data vintage,October 2025,Most MUR measure financial progress and commitments are updated to October 2025.
+Exception,M4C2I3.01 – Infrastrutture di ricerca: February 2026,Do not combine mechanically with the October 2025 observations as if they shared one reference date.
+Underlying sources cited by ANVUR,"Italia Domani open data, October 2025; Government report on PNRR implementation at 31 December 2025",Record both the ANVUR publication and the vintage/source of the underlying observations.
+PRIN measure caveat,"M4C2I1.01 – PRIN: total measure envelope €1,800.0 million; 88.5% spent in the ANVUR table","This is the whole PNRR PRIN measure, not the PRIN 2022 PNRR call alone. Do not attribute the full €1.8bn to DD 1409/2022."
+Pilot-specific PRIN 2022 PNRR,"DD 1409/2022; 1,778 projects; MUR sector-award total €419,493,888",Keep separate from national PRIN 2022 DD 104/2022 and from the aggregate M4C2I1.01 measure.
+Use in macro database,Cumulative financial progress snapshot,"Not an annual expenditure series, not a direct measure of Frascati R&D performed, and not an annual macro shock."
+Official report landing page,https://www.anvur.it/it/dati-e-pubblicazioni/rapporto-anvur,Source link; retrieve report and annexes from official ANVUR page.
+Focus 1 PDF,https://www.anvur.it/sites/default/files/2026-04/1-PNRR-e-Missione4-Rapporto-ANVUR-2026.pdf,Contains measure-level financial progress and explicit data-vintage notes
