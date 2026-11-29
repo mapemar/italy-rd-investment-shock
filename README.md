@@ -144,6 +144,8 @@ Code should be modular, tested and deterministic where possible. Raw data should
 
 - [Eurostat macro panel Italy 2010–2024](data/processed/eurostat_macro_panel_italy_2010_2024.csv) — GERD/GDP by sector, GDP and deflator proxy.
 
+- [Messy Jobs (Garicano, Li and Wu, 2026)](docs/literature/messy_jobs_ai_and_work_2026.md) — conceptual literature note on AI, task bundles and organisational change; separate from the PNRR R&D estimand.
+
 ## Workstream and version navigation
 
 - [Project workstream index](docs/WORKSTREAM_INDEX.md) — links to canonical methodology, existing PNRR analysis, supplementary chat work and current artefact locations.
