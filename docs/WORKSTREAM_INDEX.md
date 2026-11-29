@@ -22,7 +22,7 @@ Use this page to distinguish the canonical PNRR project from supplementary extra
 - [PNRR measure inventory](../data/processed/pnrr_rd_measure_inventory.csv)
 - [PNRR measure-year macro panel](../data/processed/pnrr_measure_year_macro_panel.csv)
 
-## Supplementary artefacts from recent conversations
+## Supplementary artefacts from recent conversations\n- [Americans Do IT Better (Bloom, Sadun and Van Reenen, 2012) — supplementary literature note](literature_notes/americans_do_it_better_2012.md)\n
 
 - [PRIN project linkage, Frascati and annual execution protocol](prin_2022_pnrr_data_reconstruction_protocol.md)
 - [PRIN 2022 PNRR pilot v0.2 content note](../data/intermediate/pilots/PRIN_2022_PNRR_Pilot_Final_v0.2.md)
