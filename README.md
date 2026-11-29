@@ -96,6 +96,8 @@ Code should be modular, tested and deterministic where possible. Raw data should
 ## Macro-model interface
 
 - [QUEST-RD macro-model input specification](docs/quest_rd_macro_model_input_specification.md) — candidate data inputs, R&D knowledge-production mechanism, policy-shock bridge, parameter register and minimum model handoff contract. This is a research/interface note, not a calibrated model or Italian parameter dataset.
+- [Measure-to-model classification framework](docs/measure_model_classification_framework.md) — proposed (D023) component-level archetypes linking PNRR measures to model variables, with the candidate [crosswalk](data/intermediate/measure_model_variable_crosswalk_v0_1.csv).
+- [Agent system design](docs/agent_system_design.md) — proposed (D024) roles, file ownership and reorganisation sequence.
 
 ## Project overview and dashboard
 

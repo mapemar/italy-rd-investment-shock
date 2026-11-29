@@ -256,3 +256,23 @@ Do not use a single generic `year` field to mix policy implementation, R&D perfo
 - `post_pnrr_tail_flag`: identifies post-2026 records that relate to an in-scope measure or financing instrument but are not automatically PNRR implementation.
 
 **Default PNRR implementation window:** 2020–2026. The 2027–2028 entries in the EUR 7.102bn Treasury return profile are return-to-budget cash/budget flows, not R&D performance or new PNRR implementation. The shock's primary annual series is therefore 2020–2026; a post-2026 R&D tail is included only when supported by evidence of actual eligible R&D performance in Italy.
+
+## Measure-to-model classification crosswalk
+
+### `data/intermediate/measure_model_variable_crosswalk_v0_1.csv`
+
+Candidate (unreviewed) classification of PNRR measure components; proposed under D023. One row per `measure_id` × `component_id`. No amounts or coefficients.
+
+- `measure_id`: key to `data/processed/pnrr_rd_measure_inventory.csv`.
+- `component_id`: component within the measure (C1, C2, …).
+- `component_description`: short description of the component.
+- `archetype`: T0 exited; T1 public-performed R&D grant; T2 business R&D direct support; T3 business R&D tax incentive; T4 research infrastructure / R&D capital goods; T5 researcher supply and doctoral training; T6 equity/VC/financial instrument; T7 technology transfer and ecosystem services; T8 regulatory/administrative reform; T9 non-R&D capex or outside the R&D estimand.
+- `primary_model_variable`: the single model-facing concept the component maps to.
+- `primary_mvi_ids`: candidate IDs in the macro variable register (`macro_rd_variable_interface.csv`, branch `feat/macro-rd-variable-interface`).
+- `secondary_mechanisms_non_additive`: mechanisms recorded for interpretation only; never summed.
+- `quest_rd_entry`: entry point in a QUEST-RD-type model, or the open issue preventing one.
+- `bridge_parameters`: parameters required from spend to model variable (`rho` R&D relevance, `d` domestic share, `tau` performance-year profile, `alpha` additionality, `P` deflator, plus archetype-specific ones), or `none`.
+- `double_counting_risk`: known overlap to control.
+- `classification_confidence`: high / medium / low.
+- `evidence_needed`: evidence required to confirm the component split.
+- `status`: `proposed_unreviewed` until human review.

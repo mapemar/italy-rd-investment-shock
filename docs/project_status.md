@@ -16,7 +16,7 @@ It has **not yet produced an annual estimate of additional R&D expenditure**. Th
 
 **PRIN pilot update (29 November 2026):** The original PRIN pilot workbooks v0.1 and v0.2, the MUR quantification working paper and the policy-to-macro methodology DOCX are available as downloadable conversation originals. The repository now includes v0.2 sheet-level CSV exports, a reproducible exporter, and a PRIN-specific protocol covering project/CUP/entity/local-unit linkage, funding-source versus performing-sector classification, Frascati cost treatment, transaction-date allocation and additionality. This remains a feasibility pilot: no complete national project/CUP register, transaction-level rendiconti or annual national PRIN R&D-performance series has been obtained.
 
-
+**Classification and agent design update (29 November 2026):** Proposed D023 classifies PNRR measure components by model transmission archetype (`docs/measure_model_classification_framework.md`; candidate crosswalk of 30 measures / 53 components in `data/intermediate/`, unreviewed, no amounts). Proposed D024 sets out an agent system with single file ownership (`docs/agent_system_design.md`). Neither is adopted yet.
 
 | Workstream | Status | Evidence / deliverable | Main remaining task |
 |---|---|---|---|

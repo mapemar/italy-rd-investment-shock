@@ -22,7 +22,13 @@ Use this page to distinguish the canonical PNRR project from supplementary extra
 - [PNRR measure inventory](../data/processed/pnrr_rd_measure_inventory.csv)
 - [PNRR measure-year macro panel](../data/processed/pnrr_measure_year_macro_panel.csv)
 
-## Supplementary artefacts from recent conversations\n- [Americans Do IT Better (Bloom, Sadun and Van Reenen, 2012) — supplementary literature note](literature_notes/americans_do_it_better_2012.md)\n
+## Supplementary artefacts from recent conversations
+
+- [Americans Do IT Better (Bloom, Sadun and Van Reenen, 2012) — supplementary literature note](literature_notes/americans_do_it_better_2012.md)
+- [Messy Jobs (Garicano, Li and Wu, 2026) — supplementary literature note](literature/messy_jobs_ai_and_work_2026.md)
+- [Measure-to-model classification framework (proposed, D023)](measure_model_classification_framework.md)
+- [Measure-to-model variable crosswalk v0.1 (candidate)](../data/intermediate/measure_model_variable_crosswalk_v0_1.csv)
+- [Agent system design (proposed, D024)](agent_system_design.md)
 
 - [PRIN project linkage, Frascati and annual execution protocol](prin_2022_pnrr_data_reconstruction_protocol.md)
 - [PRIN 2022 PNRR pilot v0.2 content note](../data/intermediate/pilots/PRIN_2022_PNRR_Pilot_Final_v0.2.md)

@@ -164,3 +164,22 @@ Record durable decisions here so that work does not depend on conversation histo
 - **Rationale:** The funds target start-ups and innovative companies, whose selection framework is strongly associated with high-technology products, R&D, qualified human capital and/or intellectual property. The user accepts this as a reasonable approximation for the broader innovation shock.
 - **Boundary and caveat:** This is a project-specific proxy, not a Frascati-compliant measurement of R&D performed and not an official GERD/BERD amount. Keep it separate from the official-boundary additional domestic R&D estimate. Do not count the entire EUR 650m approved envelope as annual realised expenditure; phase the proxy by actual deployment year. Do not assume additional private leverage or co-investment without evidence.
 - **Implication:** Publish two parallel results: (i) official-boundary additional domestic R&D; and (ii) an extended innovation shock including 100% of DTF/GTF deployed capital. Show the VC component separately and transparently.
+
+
+## D023 — Classify PNRR measure components by model transmission archetype
+
+- **Date:** 2026-11-29.
+- **Status:** Proposed; not yet adopted. Requires review by the project owner.
+- **Decision:** Classify each PNRR measure at **component** level into one transmission archetype (T0–T9: public-performed R&D, business R&D direct support, R&D tax incentive, research infrastructure, researcher supply, VC/financial instrument, technology transfer/ecosystem, regulatory reform, non-R&D capex, exited). Each component maps to exactly one primary model variable; secondary mechanisms are recorded but not additive.
+- **Rationale:** The four channels of D002 identify who is supported, not how support enters a macro model. QUEST-RD admits business R&D only through the wage subsidy `s_RD`; Fieldhouse and Mertens (2026) treat government-funded R&D as a separate capital stock and public infrastructure as another; the OECD microBeRD literature treats tax incentives as a user-cost wedge. Mixed measures therefore need a component split.
+- **Alternatives considered:** Keep measure-level blended R&D shares (rejected: hides the different transmission of research, capex and training components); map all public support to `s_RD` (rejected: contrary to D005 and to the QUEST-RD paper's own caution on public research).
+- **Implication:** D002 channels remain as a reporting dimension. The crosswalk `data/intermediate/measure_model_variable_crosswalk_v0_1.csv` stores no amounts or coefficients; shares and parameters go to the parameter register. See `docs/measure_model_classification_framework.md`. Decision IDs D021–D022 are used on unmerged branch `m4c2-aggregate-quantification-v0-1`; this entry takes D023 to avoid a collision.
+
+
+## D024 — Assign single ownership of artefacts in an agent system
+
+- **Date:** 2026-11-29.
+- **Status:** Proposed; not yet adopted.
+- **Decision:** Organise the work in eight roles (coordinator plus seven agents), each owning specific paths. Only the coordinator edits the decision log, project status, README and workstream index; other agents submit proposals in `docs/proposals/`. An independent QA agent gates merges.
+- **Rationale:** Parallel branches currently edit the same shared files, causing duplicate decision IDs and overlapping documents; no tests protect the processed datasets.
+- **Implication:** See `docs/agent_system_design.md`. The A01–A13 backlog remains the workflow inventory; this decision assigns those workflows to owners.
