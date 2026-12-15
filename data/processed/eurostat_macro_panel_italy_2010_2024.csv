@@ -14,19 +14,19 @@ year,sector_code,sector_label,rd_intensity_pct_gdp,rd_flag,nominal_gdp_eur_mn,gd
 2012,GOV,Government sector,0.19,,1630709.8,105.144,94.38,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2012,HES,Higher education sector,0.35,,1630709.8,105.144,94.38,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2012,PNP,Private non-profit sector,0.04,,1630709.8,105.144,94.38,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
-2013,TOTAL,All sectors,1.29,,1618965.0,103.464,95.2217,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
+2013,TOTAL,All sectors,1.3,,1618965.0,103.464,95.2217,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2013,BES,Business enterprise sector,0.71,,1618965.0,103.464,95.2217,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2013,GOV,Government sector,0.18,,1618965.0,103.464,95.2217,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2013,HES,Higher education sector,0.37,,1618965.0,103.464,95.2217,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2013,PNP,Private non-profit sector,0.04,,1618965.0,103.464,95.2217,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2014,TOTAL,All sectors,1.33,e,1633104.1,103.448,96.0682,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
-2014,BES,Business enterprise sector,0.75,,1633104.1,103.448,96.0682,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
+2014,BES,Business enterprise sector,0.76,,1633104.1,103.448,96.0682,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2014,GOV,Government sector,0.18,,1633104.1,103.448,96.0682,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2014,HES,Higher education sector,0.36,e,1633104.1,103.448,96.0682,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2014,PNP,Private non-profit sector,0.04,,1633104.1,103.448,96.0682,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2015,TOTAL,All sectors,1.33,,1660512.5,104.52,96.6786,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
-2015,BES,Business enterprise sector,0.77,,1660512.5,104.52,96.6786,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
-2015,GOV,Government sector,0.17,,1660512.5,104.52,96.6786,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
+2015,BES,Business enterprise sector,0.78,,1660512.5,104.52,96.6786,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
+2015,GOV,Government sector,0.18,,1660512.5,104.52,96.6786,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2015,HES,Higher education sector,0.34,e,1660512.5,104.52,96.6786,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2015,PNP,Private non-profit sector,0.04,,1660512.5,104.52,96.6786,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2016,TOTAL,All sectors,1.36,b,1701884.8,106.056,97.6523,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
@@ -34,7 +34,7 @@ year,sector_code,sector_label,rd_intensity_pct_gdp,rd_flag,nominal_gdp_eur_mn,gd
 2016,GOV,Government sector,0.17,,1701884.8,106.056,97.6523,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2016,HES,Higher education sector,0.33,e,1701884.8,106.056,97.6523,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2016,PNP,Private non-profit sector,0.03,,1701884.8,106.056,97.6523,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
-2017,TOTAL,All sectors,1.36,,1741307.4,107.86,98.2433,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
+2017,TOTAL,All sectors,1.37,,1741307.4,107.86,98.2433,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2017,BES,Business enterprise sector,0.85,,1741307.4,107.86,98.2433,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2017,GOV,Government sector,0.17,,1741307.4,107.86,98.2433,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2017,HES,Higher education sector,0.32,e,1741307.4,107.86,98.2433,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
@@ -69,8 +69,8 @@ year,sector_code,sector_label,rd_intensity_pct_gdp,rd_flag,nominal_gdp_eur_mn,gd
 2023,GOV,Government sector,0.2,,2141760.8,115.719,112.63,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2023,HES,Higher education sector,0.34,e,2141760.8,115.719,112.63,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2023,PNP,Private non-profit sector,0.02,,2141760.8,115.719,112.63,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
-2024,TOTAL,All sectors,1.41,,2210594.7,116.951,115.0252,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
-2024,BES,Business enterprise sector,0.8,,2210594.7,116.951,115.0252,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
+2024,TOTAL,All sectors,1.4,,2210594.7,116.951,115.0252,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
+2024,BES,Business enterprise sector,0.79,,2210594.7,116.951,115.0252,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2024,GOV,Government sector,0.21,,2210594.7,116.951,115.0252,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2024,HES,Higher education sector,0.38,e,2210594.7,116.951,115.0252,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
 2024,PNP,Private non-profit sector,0.02,,2210594.7,116.951,115.0252,"Derived from nominal GDP and chain-linked GDP volume index; GDP-wide proxy, not R&D-specific",Eurostat rd_e_gerdtot,Eurostat nama_10_gdp
