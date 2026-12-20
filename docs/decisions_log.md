@@ -164,3 +164,12 @@ Record durable decisions here so that work does not depend on conversation histo
 - **Rationale:** The funds target start-ups and innovative companies, whose selection framework is strongly associated with high-technology products, R&D, qualified human capital and/or intellectual property. The user accepts this as a reasonable approximation for the broader innovation shock.
 - **Boundary and caveat:** This is a project-specific proxy, not a Frascati-compliant measurement of R&D performed and not an official GERD/BERD amount. Keep it separate from the official-boundary additional domestic R&D estimate. Do not count the entire EUR 650m approved envelope as annual realised expenditure; phase the proxy by actual deployment year. Do not assume additional private leverage or co-investment without evidence.
 - **Implication:** Publish two parallel results: (i) official-boundary additional domestic R&D; and (ii) an extended innovation shock including 100% of DTF/GTF deployed capital. Show the VC component separately and transparently.
+
+
+## D021 — QUEST-RD teaching core for the PNRR additional R&D shock
+
+- **Date:** 2026-12-20.
+- **Status:** Adopted for scope (Marco chose the teaching core over a full QUEST-RD/Dynare replication); modelling choices proposed, pending review.
+- **Decision:** Evaluate the v0.2 additional R&D shock with a small QUEST-RD-style teaching model (`scripts/quest_rd_teaching_core.py`, `config/quest_rd_teaching_core_v0_1.json`) and a live-formula teaching workbook. Only additional R&D performed enters the model; private co-financed R&D is a separate instrument with no fiscal cost.
+- **Proposed (pending):** public R&D mapped as a complement (public knowledge stock) in the central case, with QUEST-literal substitute and MEF-style public-capital mappings as alternatives; chi fitted to the QUEST-RD EU benchmark; 37% RRF-grant financing; perfect foresight from 2021.
+- **Implication:** Results are a teaching benchmark, not official estimates. Open points OP-1..OP-10 in `docs/quest_rd_teaching_core_method.md`. The model can be upgraded to full QUEST-RD in Dynare once the model files are obtained; the shock interface stays the same.
