@@ -173,3 +173,13 @@ Record durable decisions here so that work does not depend on conversation histo
 - **Decision:** Evaluate the v0.2 additional R&D shock with a small QUEST-RD-style teaching model (`scripts/quest_rd_teaching_core.py`, `config/quest_rd_teaching_core_v0_1.json`) and a live-formula teaching workbook. Only additional R&D performed enters the model; private co-financed R&D is a separate instrument with no fiscal cost.
 - **Proposed (pending):** public R&D mapped as a complement (public knowledge stock) in the central case, with QUEST-literal substitute and MEF-style public-capital mappings as alternatives; chi fitted to the QUEST-RD EU benchmark; 37% RRF-grant financing; perfect foresight from 2021.
 - **Implication:** Results are a teaching benchmark, not official estimates. Open points OP-1..OP-10 in `docs/quest_rd_teaching_core_method.md`. The model can be upgraded to full QUEST-RD in Dynare once the model files are obtained; the shock interface stays the same.
+
+
+## D023 — Observed public R&D gap as the PNRR public shock (QUEST-RD teaching core v0.2)
+
+- **Date:** 2026-12-21.
+- **Status:** Identifying assumption set by Marco (21 Dec 2026); implementation details proposed, pending review. (D022, patents as an outcome check, is proposed on branch `feat/patent-series`.)
+- **Decision:** For the public channel (G_RD), the model shock is the observed rise of public-sector R&D (GOVERD + HERD, 2019 prices with the GDP deflator) above its log-linear trend estimated on 2016-2019, attributed to the PNRR/RRF. The RRF is an extraordinary programme; cohesion funds and ordinary university and research budgets are recurrent and are therefore in the trend (baseline). Public R&D personnel (FTE) is treated the same way and used as the high variant and as a check.
+- **Boundaries:** Business R&D is not attributed in this way: BERD is below trend from 2020 and no large PNRR measure finances it, so private R&D stays endogenous in the model. PNP stays in the baseline. 2020 (Covid) is excluded from both the trend and the shock. 2021-2025 are observed (2025 provisional); 2026 = 2025 gap is an assumption (sensitivity: 50%); zero from 2027 (D020).
+- **Relation to the measure-based estimate:** The bottom-up estimate (repo v0.2, EUR 1,575m) is kept as a comparison and as a lower bound of what is documented measure by measure. The observed gap (about EUR 4.1bn in 2019 prices, 2021-2026) also contains any non-PNRR acceleration of public R&D after 2020; attribution to the PNRR is an assumption, not an estimate.
+- **Implementation:** `scripts/quest_rd_observed_gap.py`, `scripts/quest_rd_teaching_core_v0_2.py`, `config/quest_rd_teaching_core_v0_2.json`; outputs in `outputs/quest_rd_teaching/v0_2/`; note `docs/quest_rd_observed_gap_v0_2.md`.
