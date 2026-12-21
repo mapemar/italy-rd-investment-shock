@@ -164,3 +164,11 @@ Record durable decisions here so that work does not depend on conversation histo
 - **Rationale:** The funds target start-ups and innovative companies, whose selection framework is strongly associated with high-technology products, R&D, qualified human capital and/or intellectual property. The user accepts this as a reasonable approximation for the broader innovation shock.
 - **Boundary and caveat:** This is a project-specific proxy, not a Frascati-compliant measurement of R&D performed and not an official GERD/BERD amount. Keep it separate from the official-boundary additional domestic R&D estimate. Do not count the entire EUR 650m approved envelope as annual realised expenditure; phase the proxy by actual deployment year. Do not assume additional private leverage or co-investment without evidence.
 - **Implication:** Publish two parallel results: (i) official-boundary additional domestic R&D; and (ii) an extended innovation shock including 100% of DTF/GTF deployed capital. Show the VC component separately and transparently.
+
+## D022 — Use patent series as an outcome and calibration check, not as a shock input
+
+- **Date:** 2026-12-21.
+- **Status:** Proposed (to be confirmed by the user).
+- **Decision:** Add Italian patent series (Eurostat `pat_ep_tot`; OECD `DSD_PATENTS@DF_PATENTS`) to the project data, documented in `docs/patent_series.md`. Treat them as an intermediate outcome of R&D spending: a proxy for the flow of new designs / knowledge stock, a calibration check for the ideas production function and an ex post validation series. They are not an input to the R&D shock.
+- **Rationale:** The shock is additional R&D expenditure; patents are produced by that expenditure with a 1-3 year lag, so using both as inputs would double count. Latest observations (priority year 2022, nowcast 2023) predate most PNRR R&D spending.
+- **Implication:** Keep last-year truncation flags visible; prefer OECD nowcasts for 2022-2023 priority years; do not splice the discontinued Eurostat historical patent tables to `pat_ep_tot`.
