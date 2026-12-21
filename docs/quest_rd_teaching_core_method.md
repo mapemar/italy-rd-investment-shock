@@ -85,3 +85,7 @@ Solution: numerical Jacobians in levels (`F x(t+1) + G x(t) + H x(t-1) + M e(t) 
 | Teaching workbook (18 sheets, diagram) | Done, recalculated, Check OK |
 | Decisions on OP-1..OP-4 | Pending Marco |
 | Demand block / full QUEST-RD upgrade | Not started |
+
+## 8. v0.2: observed public R&D gap (21 December 2026)
+
+A second shock route uses the observed rise of GOVERD + HERD above its 2016-2019 log-linear trend, attributed to the PNRR (decision D023). It uses the same model, with outputs in `outputs/quest_rd_teaching/v0_2/`. See `docs/quest_rd_observed_gap_v0_2.md`.

@@ -16,6 +16,7 @@ from pathlib import Path
 
 BASE = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
 OUT = Path("data/intermediate/quest_rd_teaching/eurostat_calibration.csv")
+OUT_GAP = Path("data/intermediate/quest_rd_teaching/eurostat_observed_gap.csv")
 
 # series_id: (dataset, filter params, unit label, description)
 SERIES: dict[str, tuple[str, dict, str, str]] = {
@@ -49,6 +50,26 @@ SERIES: dict[str, tuple[str, dict, str, str]] = {
                       "EUR million, current prices", "Intramural R&D, private non-profit sector"),
 }
 
+# Series for the observed public R&D gap (v0.2 shock route): R&D spending and R&D personnel (FTE)
+# by performing sector, GDP deflator and nominal GDP, 2014 onwards. Written to OUT_GAP.
+OBS_SERIES: dict[str, tuple[str, dict, str, str]] = {
+    "GDP_CP_MEUR": ("nama_10_gdp", {"na_item": "B1GQ", "unit": "CP_MEUR", "sinceTimePeriod": "2014"},
+                    "EUR million, current prices", "GDP at market prices"),
+    "GDP_DEFL_2015": ("nama_10_gdp", {"na_item": "B1GQ", "unit": "PD15_EUR", "sinceTimePeriod": "2014"},
+                      "index, 2015 = 100", "GDP price deflator"),
+    **{f"GERD_{s}_MEUR": ("rd_e_gerdtot", {"sectperf": s, "unit": "MIO_EUR", "sinceTimePeriod": "2014"},
+                          "EUR million, current prices", f"Intramural R&D expenditure, sector {s}")
+       for s in ("BES", "GOV", "HES", "PNP")},
+    **{f"RDP_{s}_FTE": ("rd_p_persocc", {"sectperf": s, "prof_pos": "TOTAL", "sex": "T", "unit": "FTE",
+                                         "sinceTimePeriod": "2014"},
+                        "full-time equivalent", f"R&D personnel (all occupations), sector {s}")
+       for s in ("BES", "GOV", "HES", "PNP")},
+    **{f"RSE_{s}_FTE": ("rd_p_persocc", {"sectperf": s, "prof_pos": "RSE", "sex": "T", "unit": "FTE",
+                                         "sinceTimePeriod": "2014"},
+                        "full-time equivalent", f"Researchers, sector {s}")
+       for s in ("BES", "GOV", "HES")},
+}
+
 
 def fetch(dataset: str, params: dict) -> tuple[dict, str]:
     query = urllib.parse.urlencode({"geo": "IT", "lang": "en", **params})
@@ -58,11 +79,11 @@ def fetch(dataset: str, params: dict) -> tuple[dict, str]:
         return json.load(resp), url
 
 
-def main() -> None:
-    OUT.parent.mkdir(parents=True, exist_ok=True)
+def main(series: dict[str, tuple[str, dict, str, str]] = SERIES, out: Path = OUT) -> None:
+    out.parent.mkdir(parents=True, exist_ok=True)
     extracted = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     rows = []
-    for sid, (dataset, params, unit, desc) in SERIES.items():
+    for sid, (dataset, params, unit, desc) in series.items():
         js, url = fetch(dataset, params)
         if len(js["id"]) and any(js["size"][i] != 1 for i, d in enumerate(js["id"]) if d != "time"):
             raise ValueError(f"{sid}: filter is not unique, sizes {dict(zip(js['id'], js['size']))}")
@@ -74,12 +95,16 @@ def main() -> None:
                          "year": year, "value": "" if val is None else val, "flag": flags.get(str(pos), ""),
                          "dataset_updated": js.get("updated", ""), "extracted_at_utc": extracted,
                          "source_url": url})
-    with OUT.open("w", newline="", encoding="utf-8") as fh:
+    with out.open("w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
         w.writeheader()
         w.writerows(rows)
-    print(f"wrote {OUT} ({len(rows)} rows)")
+    print(f"wrote {out} ({len(rows)} rows)")
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--observed-gap" in sys.argv:
+        main(OBS_SERIES, OUT_GAP)
+    else:
+        main()
