@@ -256,3 +256,11 @@ Do not use a single generic `year` field to mix policy implementation, R&D perfo
 - `post_pnrr_tail_flag`: identifies post-2026 records that relate to an in-scope measure or financing instrument but are not automatically PNRR implementation.
 
 **Default PNRR implementation window:** 2020–2026. The 2027–2028 entries in the EUR 7.102bn Treasury return profile are return-to-budget cash/budget flows, not R&D performance or new PNRR implementation. The shock's primary annual series is therefore 2020–2026; a post-2026 R&D tail is included only when supported by evidence of actual eligible R&D performance in Italy.
+
+
+## Patent series (`data/processed/italy_patent_series_*.csv`)
+
+- `series_id`: stable id. Prefix `ES_` = Eurostat observed, `OE_` = OECD observed, `DE_` = derived; suffix `_NR` count, `_PMHAB` per million inhabitants, `_SHEU` / `_SHW` share of EU27 / world (%), `_NOWC` OECD nowcast.
+- `gruppo`, `variabile`, `unita`, `fonte`, `codice_dataset`: as in the annual R&D database; derived rows give their formula in `codice_dataset`.
+- Tidy file: `year`, `value` (missing years omitted). Wide file: one column per year 2000-2026, blank when missing.
+- See `docs/patent_series.md` for sources, date types (filing / priority / grant), fractional counting and truncation.
